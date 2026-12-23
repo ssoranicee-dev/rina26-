@@ -1,0 +1,6 @@
+{
+  "name": "رابط ويب",
+  "description": "تطبيق قابل للتثبيت لتشغيل الرابط المباشر مع دعم الروابط العميقة والإشعارات الفورية والتخزين المحلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">رابط ويب</string>
+    <string name="default_home_url">https://ais-pre-77ptnutui6ejdezzoocnhn-833594716849.europe-west2.run.app/</string>
+    <string name="notification_channel_name">إشعارات التطبيق الفورية</string>
+    <string name="notification_channel_description">تنبيهات فورية من الرابط والتذكيرات المحلية المحفوظة</string>
+
+    <string name="nav_home">التطبيق</string>
+    <string name="nav_storage">المحلي</string>
+    <string name="nav_notifications">الإشعارات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="action_back">رجوع</string>
+    <string name="action_forward">تقدم</string>
+    <string name="action_reload">إعادة تحميل</string>
+    <string name="action_home">الرئيسية</string>
+    <string name="action_bookmark">حفظ الرابط</string>
+    <string name="action_bookmark_saved">تم الحفظ</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_open_external">فتح بالمتصفح</string>
+    <string name="action_fullscreen">وضع ملء الشاشة</string>
+    <string name="action_exit_fullscreen">إظهار الأشرطة</string>
+    <string name="action_clear_cache">مسح الذاكرة المؤقتة</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_add">إضافة</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_send_notification">إرسال إشعار فوري</string>
+    <string name="action_enable_notifications">تفعيل الإشعارات</string>
+    <string name="action_mark_all_read">تحديد الكل كمقروء</string>
+    <string name="action_clear_all">مسح الكل</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_open_storage">عرض المحفوظات</string>
+
+    <string name="status_online">متصل</string>
+    <string name="status_offline">غير متصل - وضع التخزين المحلي</string>
+    <string name="status_loading">جاري التحميل...</string>
+    <string name="offline_title">لا يوجد اتصال بالإنترنت</string>
+    <string name="offline_subtitle">تعذر الوصول إلى الرابط الآن. يمكنك المحاولة مجدداً أو تصفح الروابط والملاحظات المحفوظة محلياً.</string>
+
+    <string name="storage_title">التخزين المحلي</string>
+    <string name="storage_subtitle">الروابط المحفوظة، الملاحظات، وبيانات التطبيق على جهازك</string>
+    <string name="tab_bookmarks">الروابط المحفوظة</string>
+    <string name="tab_notes">الملاحظات</string>
+    <string name="tab_kv">بيانات الويب</string>
+    <string name="empty_bookmarks_title">لا توجد روابط محفوظة بعد</string>
+    <string name="empty_bookmarks_desc">اضغط على أيقونة الحفظ في شريط التطبيق لحفظ أي صفحة للوصول السريع لاحقاً.</string>
+    <string name="empty_notes_title">لا توجد ملاحظات محلية</string>
+    <string name="empty_notes_desc">أضف ملاحظاتك أو ملخصاتك لتبقى متاحة على جهازك حتى بدون إنترنت.</string>
+    <string name="empty_kv_title">لا توجد بيانات محلية مخزنة من الرابط</string>
+    <string name="empty_kv_desc">يمكن للرابط حفظ البيانات محلياً تلقائياً عبر الجسر البرمجي للتطبيق أو يمكنك إضافة سجل يدوياً.</string>
+
+    <string name="notifications_title">الإشعارات الفورية</string>
+    <string name="notifications_subtitle">سجل التنبيهات وإرسال إشعار فوري تجريبي</string>
+    <string name="notifications_permission_banner_title">الإشعارات الفورية غير مفعّلة</string>
+    <string name="notifications_permission_banner_desc">فعّل إذن الإشعارات لتصلك التنبيهات من الرابط والتذكيرات فوراً.</string>
+    <string name="notifications_permission_granted">الإشعارات الفورية مفعّلة وجاهزة</string>
+    <string name="empty_notifications_title">لا توجد إشعارات بعد</string>
+    <string name="empty_notifications_desc">ستظهر هنا جميع الإشعارات الفورية الواردة من الرابط أو المرسلة يدوياً.</string>
+
+    <string name="settings_title">إعدادات التطبيق</string>
+    <string name="settings_link_section">إعدادات الرابط الأساسي</string>
+    <string name="settings_storage_section">التخزين المحلي والذاكرة</string>
+    <string name="settings_notifications_section">الإشعارات والأذونات</string>
+    <string name="settings_experience_section">تجربة التصفح</string>
+</resources>
